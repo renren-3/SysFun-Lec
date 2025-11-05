@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quizizz-Style Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="app__header">
+        <h1 class="app__title">Quizizz-Style Quiz</h1>
+        <div class="app__meta">
+          <span id="progress">Question 1</span>
+          <span id="score">Score: 0</span>
+        </div>
+      </header>
+
+      <main class="card" id="card">
+        <div class="card__body">
+          <div id="questionText" class="question"></div>
+          <ul id="choices" class="choices"></ul>
+        </div>
+        <div class="card__footer">
+          <div id="feedback" class="feedback" aria-live="polite"></div>
+          <div class="actions">
+            <button id="nextBtn" class="btn btn--primary" disabled>Next</button>
+            <button id="restartBtn" class="btn btn--ghost hidden">Restart</button>
+          </div>
+        </div>
+      </main>
+
+      <footer class="app__footer">
+        <small>One question at a time. Shows correctness and correct answer after selection.</small>
+      </footer>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
